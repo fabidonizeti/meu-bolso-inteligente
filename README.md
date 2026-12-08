@@ -14,26 +14,3 @@ Dashboard responsivo de uma fintech, desenvolvido com **HTML5** e **Tailwind CSS
 
 Abra diretamente o arquivo `dist/index.html`. O CSS compilado já acompanha o projeto, portanto não é necessário instalar dependências para visualizar a página.
 
-## Como desenvolver
-
-```bash
-npm install
-npm run dev
-```
-
-O comando `npm run dev` monitora alterações e atualiza `dist/css/styles.css`.
-
-Para gerar uma build única:
-
-```bash
-npm run build
-```
-
-## Tecnologias
-
-- HTML5 semântico
-- Tailwind CSS 4 via Tailwind CLI
-- CSS Grid e Flexbox por classes utilitárias
-- Responsividade Mobile First com breakpoints `md`, `lg` e `xl`
-
-Não foi utilizado JavaScript.
