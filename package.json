@@ -1,0 +1,17 @@
+{
+  "name": "meu-bolso-inteligente-tailwind",
+  "version": "1.0.0",
+  "description": "Dashboard responsivo da fintech Meu Bolso Inteligente desenvolvido com HTML5 e Tailwind CSS.",
+  "scripts": {
+    "build": "npx @tailwindcss/cli -i ./src/input.css -o ./dist/css/styles.css",
+    "dev": "npx @tailwindcss/cli -i ./src/input.css -o ./dist/css/styles.css --watch"
+  },
+  "keywords": ["fiap", "fintech", "tailwindcss", "html5", "responsive"],
+  "author": "Fabiana Donizeti Lurdes Lima",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@tailwindcss/cli": "^4.1.18",
+    "tailwindcss": "^4.1.18"
+  }
+}

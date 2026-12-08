@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Dashboard responsivo da fintech Meu Bolso Inteligente.">
+  <title>Meu Bolso Inteligente | Dashboard</title>
+  <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body class="min-h-screen bg-brand-bg font-sans text-brand-ink antialiased">
+  <header class="sticky top-0 z-40 flex min-h-16 items-center justify-between gap-4 border-b border-slate-200 bg-white px-4 py-3 shadow-sm lg:px-7">
+    <a class="flex shrink-0 items-center gap-3 font-bold text-brand-navy" href="#inicio" aria-label="Meu Bolso Inteligente - início">
+      <span class="grid size-10 place-items-center rounded-xl bg-linear-to-br from-brand-blue to-brand-teal text-sm font-black text-white shadow-md">R$</span>
+      <span class="hidden text-lg sm:inline">Meu Bolso <strong class="text-brand-teal">Inteligente</strong></span>
+    </a>
+    <nav aria-label="Navegação principal" class="hidden md:block">
+      <ul class="flex items-center gap-1 text-sm font-semibold text-slate-500">
+        <li><a class="rounded-lg bg-blue-50 px-4 py-2 text-brand-blue" href="#inicio">Visão geral</a></li>
+        <li><a class="rounded-lg px-4 py-2 transition hover:bg-slate-100 hover:text-brand-navy" href="#movimentacoes">Movimentações</a></li>
+        <li><a class="rounded-lg px-4 py-2 transition hover:bg-slate-100 hover:text-brand-navy" href="#metas">Metas</a></li>
+      </ul>
+    </nav>
+    <div class="flex items-center gap-2 text-sm font-semibold text-slate-600" aria-label="Perfil de usuário">
+      <span class="grid size-9 place-items-center rounded-full bg-brand-navy text-xs text-white">FL</span>
+      <span class="hidden lg:inline">Olá, Fabiana</span>
+    </div>
+  </header>
+
+  <div id="inicio" class="mx-auto grid max-w-[1600px] grid-cols-1 lg:grid-cols-[250px_minmax(0,1fr)]">
+    <aside class="bg-linear-to-b from-brand-navy to-[#17206a] p-4 text-white lg:min-h-[calc(100vh-4rem)] lg:p-5" aria-label="Menu lateral">
+      <nav>
+        <ul class="grid grid-cols-4 gap-2 text-center text-xs font-semibold lg:grid-cols-1 lg:text-left lg:text-sm">
+          <li><a class="flex flex-col items-center gap-1 rounded-xl bg-white/15 px-3 py-3 text-white ring-1 ring-white/15 lg:flex-row lg:gap-3" href="#inicio"><span aria-hidden="true">⌂</span> Dashboard</a></li>
+          <li><a class="flex flex-col items-center gap-1 rounded-xl px-3 py-3 text-blue-100 transition hover:bg-white/10 hover:text-white lg:flex-row lg:gap-3" href="#movimentacoes"><span aria-hidden="true">↕</span> Despesas</a></li>
+          <li><a class="flex flex-col items-center gap-1 rounded-xl px-3 py-3 text-blue-100 transition hover:bg-white/10 hover:text-white lg:flex-row lg:gap-3" href="#categorias"><span aria-hidden="true">◉</span> Categorias</a></li>
+          <li><a class="flex flex-col items-center gap-1 rounded-xl px-3 py-3 text-blue-100 transition hover:bg-white/10 hover:text-white lg:flex-row lg:gap-3" href="#relatorio"><span aria-hidden="true">▥</span> Relatórios</a></li>
+        </ul>
+      </nav>
+      <section class="mt-6 hidden rounded-2xl border border-white/15 bg-white/10 p-5 lg:block">
+        <span class="text-2xl" aria-hidden="true">💡</span>
+        <h2 class="mt-3 font-bold">Dica inteligente</h2>
+        <p class="mt-2 text-sm leading-6 text-blue-100">Reserve pelo menos 10% da renda para seus objetivos.</p>
+      </section>
+    </aside>
+
+    <main class="min-w-0 space-y-6 p-4 sm:p-6 lg:p-8">
+      <section class="flex flex-col gap-5 rounded-3xl bg-linear-to-r from-brand-navy via-[#1b2a74] to-brand-teal p-6 text-white shadow-xl lg:flex-row lg:items-center lg:justify-between lg:p-8" aria-labelledby="titulo-dashboard">
+        <div class="max-w-3xl">
+          <p class="text-xs font-bold uppercase tracking-[0.18em] text-cyan-200">Resumo de novembro</p>
+          <h1 id="titulo-dashboard" class="mt-2 text-2xl font-black leading-tight sm:text-3xl lg:text-4xl">Seu dinheiro, mais claro e sob controle.</h1>
+          <p class="mt-3 max-w-2xl text-sm leading-6 text-blue-100 sm:text-base">Acompanhe seus gastos, identifique oportunidades e avance nos seus objetivos financeiros.</p>
+        </div>
+        <a class="inline-flex w-fit items-center justify-center rounded-xl bg-white px-5 py-3 text-sm font-bold text-brand-navy shadow-lg transition hover:-translate-y-0.5 hover:bg-cyan-50" href="#movimentacoes">Ver movimentações</a>
+      </section>
+
+      <section class="grid grid-cols-1 gap-4 md:grid-cols-3" aria-label="Resumo financeiro">
+        <article class="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm transition hover:-translate-y-1 hover:shadow-lg">
+          <div class="flex items-start justify-between"><span class="grid size-10 place-items-center rounded-xl bg-blue-100 text-brand-blue" aria-hidden="true">▣</span><span class="rounded-full bg-blue-50 px-2 py-1 text-xs font-bold text-brand-blue">Atual</span></div>
+          <p class="mt-5 text-sm font-semibold text-slate-500">Saldo disponível</p><strong class="mt-1 block text-2xl font-black text-brand-navy">R$ 3.245,80</strong><p class="mt-2 text-xs text-slate-400">Atualizado hoje</p>
+        </article>
+        <article class="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm transition hover:-translate-y-1 hover:shadow-lg">
+          <div class="flex items-start justify-between"><span class="grid size-10 place-items-center rounded-xl bg-emerald-100 text-emerald-700" aria-hidden="true">↗</span><span class="rounded-full bg-emerald-50 px-2 py-1 text-xs font-bold text-emerald-700">+8,2%</span></div>
+          <p class="mt-5 text-sm font-semibold text-slate-500">Receitas no mês</p><strong class="mt-1 block text-2xl font-black text-brand-navy">R$ 5.420,00</strong><p class="mt-2 text-xs text-slate-400">Comparado ao mês anterior</p>
+        </article>
+        <article class="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm transition hover:-translate-y-1 hover:shadow-lg">
+          <div class="flex items-start justify-between"><span class="grid size-10 place-items-center rounded-xl bg-rose-100 text-rose-700" aria-hidden="true">↘</span><span class="rounded-full bg-rose-50 px-2 py-1 text-xs font-bold text-rose-700">-3,1%</span></div>
+          <p class="mt-5 text-sm font-semibold text-slate-500">Despesas no mês</p><strong class="mt-1 block text-2xl font-black text-brand-navy">R$ 2.174,20</strong><p class="mt-2 text-xs text-slate-400">Você gastou menos este mês</p>
+        </article>
+      </section>
+
+      <section class="grid grid-cols-1 gap-5 xl:grid-cols-[minmax(0,1.65fr)_minmax(300px,0.8fr)]">
+        <article id="categorias" class="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-6">
+          <header class="flex items-end justify-between gap-3"><div><p class="text-xs font-bold uppercase tracking-[0.16em] text-brand-teal">Organização dos gastos</p><h2 class="mt-1 text-xl font-black text-brand-navy">Despesas por categoria</h2></div><span class="text-xs font-semibold text-slate-400">Novembro</span></header>
+          <div class="mt-6 space-y-5">
+            <div><div class="mb-2 flex justify-between text-sm"><span class="font-semibold">Alimentação</span><strong>R$ 720</strong></div><div class="h-2.5 overflow-hidden rounded-full bg-slate-100"><div class="h-full w-[72%] rounded-full bg-brand-blue"></div></div></div>
+            <div><div class="mb-2 flex justify-between text-sm"><span class="font-semibold">Moradia</span><strong>R$ 610</strong></div><div class="h-2.5 overflow-hidden rounded-full bg-slate-100"><div class="h-full w-[61%] rounded-full bg-brand-teal"></div></div></div>
+            <div><div class="mb-2 flex justify-between text-sm"><span class="font-semibold">Transporte</span><strong>R$ 390</strong></div><div class="h-2.5 overflow-hidden rounded-full bg-slate-100"><div class="h-full w-[39%] rounded-full bg-amber-400"></div></div></div>
+            <div><div class="mb-2 flex justify-between text-sm"><span class="font-semibold">Lazer</span><strong>R$ 280</strong></div><div class="h-2.5 overflow-hidden rounded-full bg-slate-100"><div class="h-full w-[28%] rounded-full bg-violet-500"></div></div></div>
+          </div>
+        </article>
+
+        <aside id="metas" class="rounded-2xl bg-brand-navy p-6 text-white shadow-lg">
+          <p class="text-xs font-bold uppercase tracking-[0.16em] text-cyan-200">Meta financeira</p><h2 class="mt-1 text-xl font-black">Reserva de emergência</h2>
+          <div class="relative mx-auto mt-6 grid size-44 place-items-center rounded-full bg-[conic-gradient(#32c4a5_0_68%,rgba(255,255,255,0.14)_68%_100%)]"><div class="grid size-32 place-items-center rounded-full bg-brand-navy text-center"><span><strong class="block text-3xl">68%</strong><small class="text-blue-200">concluída</small></span></div></div>
+          <div class="mt-6 flex justify-between text-sm"><span class="text-blue-200">Acumulado</span><strong>R$ 6.800</strong></div><div class="mt-2 flex justify-between text-sm"><span class="text-blue-200">Objetivo</span><strong>R$ 10.000</strong></div>
+          <a class="mt-5 block rounded-xl bg-white px-4 py-3 text-center text-sm font-bold text-brand-navy transition hover:bg-cyan-50" href="#metas">Ver todas as metas</a>
+        </aside>
+      </section>
+
+      <section class="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-6" id="movimentacoes">
+        <header class="flex items-end justify-between gap-4"><div><p class="text-xs font-bold uppercase tracking-[0.16em] text-brand-teal">Histórico</p><h2 class="mt-1 text-xl font-black text-brand-navy">Últimas movimentações</h2></div><a class="text-sm font-bold text-brand-blue hover:underline" href="#movimentacoes">Ver todas</a></header>
+        <div class="mt-5 overflow-x-auto">
+          <table class="w-full min-w-[720px] border-collapse text-left text-sm">
+            <caption class="sr-only">Movimentações financeiras recentes</caption>
+            <thead><tr class="border-b border-slate-200 text-xs uppercase tracking-wider text-slate-400"><th class="px-3 py-3">Descrição</th><th class="px-3 py-3">Categoria</th><th class="px-3 py-3">Data</th><th class="px-3 py-3">Valor</th><th class="px-3 py-3">Status</th></tr></thead>
+            <tbody class="divide-y divide-slate-100">
+              <tr class="hover:bg-slate-50"><td class="px-3 py-4 font-semibold"><span class="mr-2 text-brand-blue">●</span>Supermercado</td><td class="px-3 py-4 text-slate-500">Alimentação</td><td class="px-3 py-4 text-slate-500">28/11/2026</td><td class="px-3 py-4 font-bold text-rose-600">- R$ 286,40</td><td class="px-3 py-4"><span class="rounded-full bg-emerald-50 px-3 py-1 text-xs font-bold text-emerald-700">Concluída</span></td></tr>
+              <tr class="hover:bg-slate-50"><td class="px-3 py-4 font-semibold"><span class="mr-2 text-emerald-500">●</span>Salário</td><td class="px-3 py-4 text-slate-500">Receita</td><td class="px-3 py-4 text-slate-500">25/11/2026</td><td class="px-3 py-4 font-bold text-emerald-700">+ R$ 4.500,00</td><td class="px-3 py-4"><span class="rounded-full bg-emerald-50 px-3 py-1 text-xs font-bold text-emerald-700">Concluída</span></td></tr>
+              <tr class="hover:bg-slate-50"><td class="px-3 py-4 font-semibold"><span class="mr-2 text-amber-400">●</span>Transporte</td><td class="px-3 py-4 text-slate-500">Mobilidade</td><td class="px-3 py-4 text-slate-500">24/11/2026</td><td class="px-3 py-4 font-bold text-rose-600">- R$ 42,90</td><td class="px-3 py-4"><span class="rounded-full bg-emerald-50 px-3 py-1 text-xs font-bold text-emerald-700">Concluída</span></td></tr>
+              <tr class="hover:bg-slate-50"><td class="px-3 py-4 font-semibold"><span class="mr-2 text-violet-500">●</span>Streaming</td><td class="px-3 py-4 text-slate-500">Lazer</td><td class="px-3 py-4 text-slate-500">20/11/2026</td><td class="px-3 py-4 font-bold text-rose-600">- R$ 39,90</td><td class="px-3 py-4"><span class="rounded-full bg-amber-50 px-3 py-1 text-xs font-bold text-amber-700">Agendada</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section id="relatorio" class="flex flex-col gap-5 rounded-2xl bg-linear-to-r from-brand-teal to-[#0d6f82] p-6 text-white shadow-lg md:flex-row md:items-center md:justify-between">
+        <div class="max-w-3xl"><p class="text-xs font-bold uppercase tracking-[0.16em] text-cyan-100">Recomendação personalizada</p><h2 class="mt-1 text-xl font-black">Seu bolso pode render mais</h2><p class="mt-2 text-sm leading-6 text-cyan-50">Se você reduzir 15% dos gastos com lazer e alimentação, poderá acrescentar cerca de R$ 171 por mês à sua reserva.</p></div>
+        <a class="inline-flex shrink-0 items-center justify-center rounded-xl bg-white px-5 py-3 text-sm font-bold text-brand-teal transition hover:-translate-y-0.5 hover:bg-cyan-50" href="#relatorio">Ver relatório mensal</a>
+      </section>
+    </main>
+  </div>
+  <footer class="border-t border-slate-200 bg-white px-4 py-5 text-center text-xs font-semibold text-slate-400"><p>Meu Bolso Inteligente • Projeto acadêmico Fintech • FIAP</p></footer>
+</body>
+</html>
